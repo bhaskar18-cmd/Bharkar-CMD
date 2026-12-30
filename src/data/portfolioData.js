@@ -1,0 +1,267 @@
+export const PROFILE = {
+  name: 'Bhaskar Karmakar',
+  initials: 'BK',
+  role: 'Electrical Engineering',
+  tagline: 'AI App Builder by Hobby',
+  location: 'India',
+  email: 'hello@bhaskarkarmakar.dev',
+  heroSummary:
+    'I study how electrical energy flows through circuits, machines, and power systems — and outside the lab, I build practical applications with AI to turn curious ideas into working software.',
+  availabilityNote: 'Demo portfolio — replace links & projects anytime',
+  socials: [
+    { label: 'GitHub', handle: '@bhaskarkarmakar', href: '#contact', placeholder: true },
+    { label: 'LinkedIn', handle: 'in/bhaskarkarmakar', href: '#contact', placeholder: true },
+    { label: 'X / Twitter', handle: '@bhaskar_ee', href: '#contact', placeholder: true },
+    { label: 'Resume / CV', handle: 'Add PDF Link Later', href: '#contact', placeholder: true },
+  ],
+};
+
+export const TIMELINE = [
+  {
+    period: 'Present',
+    title: 'Electrical Engineering Studies & Labs',
+    description:
+      'Focused on power systems, electrical machines, circuit analysis, and renewable energy fundamentals.',
+  },
+  {
+    period: 'Hobby Track',
+    title: 'Creating Apps with AI',
+    description:
+      'Experimenting with modern AI workflows to design, prototype, and ship clean web apps and utility tools.',
+  },
+  {
+    period: 'Ongoing',
+    title: 'Hardware Meets Software',
+    description:
+      'Bridging physical engineering concepts with visual dashboards, calculators, and interactive simulations.',
+  },
+];
+
+export const PROJECTS = [
+  {
+    id: 'smart-grid-monitor',
+    title: 'Smart Grid Telemetry Monitor',
+    category: 'Electrical',
+    year: 'Demo · 2026',
+    image: '/images/smart-grid.jpg',
+    summary:
+      'Interactive substation dashboard concept for visualizing three-phase voltage waveforms, frequency stability, and transformer load balance.',
+    problem:
+      'Raw power grid readings from multiple feeders are difficult to interpret quickly when checking for voltage imbalance or overloading.',
+    approach:
+      'Modeled a clean telemetry layout grouping grid frequency, total active/reactive demand, and transformer utilization gauges in one scannable view.',
+    outcome:
+      'Demo concept ready to be wired to real IoT meter streams or simulation data. Replace this card with your own project details later.',
+    tags: ['Power Systems', 'Telemetry UI', '3-Phase Analysis'],
+    demoUrl: '#',
+    repoUrl: '#',
+  },
+  {
+    id: 'ai-circuit-assistant',
+    title: 'AI Circuit Diagnostics Studio',
+    category: 'AI Apps',
+    year: 'Demo · 2026',
+    image: '/images/ai-circuit.jpg',
+    summary:
+      'AI-assisted schematic companion designed to explain circuit nodes, highlight signal pathways, and summarize thermal or impedance checks.',
+    problem:
+      'Debugging multi-node PCB layouts and checking voltage levels across traces can be slow for students and solo builders.',
+    approach:
+      'Combined a visual node inspector with structured AI explanations so learners can trace optimal signals and spot anomalies faster.',
+    outcome:
+      'Showcases the hobby of building AI-powered apps tailored for engineering workflows. Swap in your live app URL when ready.',
+    tags: ['AI Workflow', 'Circuit Analysis', 'Web App'],
+    demoUrl: '#',
+    repoUrl: '#',
+  },
+  {
+    id: 'solar-mppt-tracker',
+    title: 'Solar MPPT Curve Explorer',
+    category: 'Renewables',
+    year: 'Demo · 2026',
+    image: '/images/solar-mppt.jpg',
+    summary:
+      'Photovoltaic maximum power point tracking visualizer showing real-time I-V and P-V curves under changing irradiance.',
+    problem:
+      'Understanding how solar arrays track peak power across fluctuating sunlight conditions is much clearer visually than from static equations.',
+    approach:
+      'Designed a clean analytical interface pairing array input parameters with dynamic sweep curves and efficiency readouts.',
+    outcome:
+      'A demo renewable-energy showcase tying Electrical Engineering principles together with interactive software visualization.',
+    tags: ['Solar PV', 'MPPT', 'Simulation'],
+    demoUrl: '#',
+    repoUrl: '#',
+  },
+];
+
+export const SKILL_GROUPS = [
+  {
+    title: 'Electrical Engineering',
+    key: 'electrical',
+    skills: [
+      'Circuit Analysis',
+      'Power Systems',
+      'Electrical Machines',
+      'Control Systems',
+      'Power Electronics',
+      'Solar & Renewables',
+    ],
+  },
+  {
+    title: 'AI & App Building',
+    key: 'ai',
+    skills: [
+      'AI-Assisted Prototyping',
+      'Prompt Engineering',
+      'Web App Design',
+      'React & JavaScript',
+      'Interactive UI',
+      'API Integration',
+    ],
+  },
+  {
+    title: 'Tools & Exploration',
+    key: 'tools',
+    skills: [
+      'MATLAB / Simulink',
+      'Circuit Simulation',
+      'Python Basics',
+      'HTML & CSS',
+      'Git & GitHub',
+      'Problem Solving',
+    ],
+  },
+];
+
+export const SOLAR_BODIES = [
+  {
+    id: 'sun',
+    name: 'Sun',
+    role: 'Core · Bhaskar Karmakar',
+    color: '#f5b942',
+    radius: 26,
+    orbitRadius: 0,
+    speed: 0,
+    distance: '0 AU (Center)',
+    period: 'System Anchor',
+    fact: 'Just as the Sun drives the entire solar system with light and energy, curiosity about power and intelligent systems drives every project here.',
+    linkLabel: 'Jump to About',
+    linkHref: '#about',
+  },
+  {
+    id: 'mercury',
+    name: 'Mercury',
+    role: 'Rapid Prototyping',
+    color: '#9fa6b2',
+    radius: 4.5,
+    orbitRadius: 52,
+    speed: 1.55,
+    distance: '57.9M km',
+    period: '88 days',
+    fact: 'The fastest orbiting planet — a nod to turning quick AI app ideas into working prototypes before momentum cools.',
+    linkLabel: 'View Projects',
+    linkHref: '#projects',
+  },
+  {
+    id: 'venus',
+    name: 'Venus',
+    role: 'Hobby · AI App Building',
+    color: '#e6c58f',
+    radius: 7,
+    orbitRadius: 78,
+    speed: 1.15,
+    distance: '108.2M km',
+    period: '225 days',
+    fact: 'Brightest planet in the night sky. Represents Bhaskar’s creative hobby of building useful, modern apps with AI.',
+    linkLabel: 'Explore AI Hobby',
+    linkHref: '#about',
+  },
+  {
+    id: 'earth',
+    name: 'Earth',
+    role: 'Home Base · About Me',
+    color: '#4f9cf9',
+    radius: 7.5,
+    orbitRadius: 108,
+    speed: 0.9,
+    distance: '149.6M km',
+    period: '365 days',
+    hasMoon: true,
+    fact: 'Where Electrical Engineering meets everyday problem-solving. Click to read more about Bhaskar’s background and journey.',
+    linkLabel: 'Read About Section',
+    linkHref: '#about',
+  },
+  {
+    id: 'mars',
+    name: 'Mars',
+    role: 'Featured Projects',
+    color: '#d96b4f',
+    radius: 5.8,
+    orbitRadius: 138,
+    speed: 0.72,
+    distance: '227.9M km',
+    period: '687 days',
+    fact: 'The frontier of exploration. Explore demo projects spanning smart grids, AI circuit tools, and solar MPPT tracking.',
+    linkLabel: 'Open Projects',
+    linkHref: '#projects',
+  },
+  {
+    id: 'jupiter',
+    name: 'Jupiter',
+    role: 'Electrical Core',
+    color: '#d9a773',
+    radius: 14,
+    orbitRadius: 186,
+    speed: 0.42,
+    distance: '778.5M km',
+    period: '11.9 years',
+    isGasGiant: true,
+    fact: 'The largest planet in the system — representing big foundational concepts like power systems, machines, and control theory.',
+    linkLabel: 'View Capabilities',
+    linkHref: '#skills',
+  },
+  {
+    id: 'saturn',
+    name: 'Saturn',
+    role: 'Skills & Stack',
+    color: '#e6cf98',
+    radius: 11.5,
+    orbitRadius: 234,
+    speed: 0.3,
+    distance: '1.43B km',
+    period: '29.5 years',
+    hasRings: true,
+    fact: 'Iconic rings built from countless components working in harmony — just like engineering fundamentals paired with software tools.',
+    linkLabel: 'See Skills',
+    linkHref: '#skills',
+  },
+  {
+    id: 'uranus',
+    name: 'Uranus',
+    role: 'AI Experiments',
+    color: '#80d8da',
+    radius: 8.5,
+    orbitRadius: 274,
+    speed: 0.22,
+    distance: '2.87B km',
+    period: '84 years',
+    hasSubtleRing: true,
+    fact: 'Tilted on its side and wonderfully unconventional — exploring new ways to blend AI creativity with electrical engineering.',
+    linkLabel: 'View Demo Work',
+    linkHref: '#projects',
+  },
+  {
+    id: 'neptune',
+    name: 'Neptune',
+    role: 'Contact & Links',
+    color: '#4f7de8',
+    radius: 8,
+    orbitRadius: 308,
+    speed: 0.16,
+    distance: '4.50B km',
+    period: '165 years',
+    fact: 'The outer beacon of the solar system. Reach out to collaborate, share ideas, or connect once social links are added.',
+    linkLabel: 'Go to Contact',
+    linkHref: '#contact',
+  },
+];
