@@ -43,7 +43,7 @@ export const PROJECTS = [
     title: 'Smart Grid Telemetry Monitor',
     category: 'Electrical',
     year: 'Demo · 2026',
-    image: '/images/smart-grid.jpg',
+    image: `${import.meta.env.BASE_URL}images/smart-grid.jpg`,
     summary:
       'Interactive substation dashboard concept for visualizing three-phase voltage waveforms, frequency stability, and transformer load balance.',
     problem:
@@ -61,7 +61,7 @@ export const PROJECTS = [
     title: 'AI Circuit Diagnostics Studio',
     category: 'AI Apps',
     year: 'Demo · 2026',
-    image: '/images/ai-circuit.jpg',
+    image: `${import.meta.env.BASE_URL}images/ai-circuit.jpg`,
     summary:
       'AI-assisted schematic companion designed to explain circuit nodes, highlight signal pathways, and summarize thermal or impedance checks.',
     problem:
@@ -79,7 +79,7 @@ export const PROJECTS = [
     title: 'Solar MPPT Curve Explorer',
     category: 'Renewables',
     year: 'Demo · 2026',
-    image: '/images/solar-mppt.jpg',
+    image: `${import.meta.env.BASE_URL}images/solar-mppt.jpg`,
     summary:
       'Photovoltaic maximum power point tracking visualizer showing real-time I-V and P-V curves under changing irradiance.',
     problem:
