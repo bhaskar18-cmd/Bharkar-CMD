@@ -11,7 +11,7 @@ import {
   Zap,
 } from 'lucide-react';
 import Navbar from './components/Navbar';
-import SolarSystem from './components/SolarSystem';
+import SpaceObservatory from './components/SpaceObservatory';
 import ProjectModal from './components/ProjectModal';
 import { PROFILE, PROJECTS, SKILL_GROUPS, TIMELINE } from './data/portfolioData';
 
@@ -101,8 +101,8 @@ export default function App() {
           </div>
         </section>
 
-        {/* Interactive Solar System */}
-        <SolarSystem />
+        {/* Interactive Solar System & Live Satellites */}
+        <SpaceObservatory />
 
         {/* About & Hobby */}
         <section id="about" className="section">

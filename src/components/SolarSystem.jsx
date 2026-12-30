@@ -96,7 +96,7 @@ function createAsteroids(count) {
   return belt;
 }
 
-export default function SolarSystem() {
+export default function SolarSystem({ embedded = false }) {
   const canvasRef = useRef(null);
   const stageRef = useRef(null);
 
@@ -416,6 +416,33 @@ export default function SolarSystem() {
 
       st.positions = renderQueue;
 
+      // Subtle directional trail arcs showing counter-clockwise motion
+      if (st.showOrbits) {
+        SOLAR_BODIES.forEach((body, idx) => {
+          if (body.orbitRadius === 0) return;
+          const rx = body.orbitRadius * scale;
+          const ry = rx * ELLIPSE_Y;
+          const curAngle = st.angles[idx];
+          const trailSpan = st.selectedId === body.id || st.hoveredId === body.id ? 0.55 : 0.28;
+          const steps = 16;
+          ctx.lineCap = 'round';
+          for (let s = 0; s < steps; s += 1) {
+            const t0 = s / steps;
+            const t1 = (s + 1) / steps;
+            const a0 = curAngle - trailSpan * (1 - t0);
+            const a1 = curAngle - trailSpan * (1 - t1);
+            ctx.strokeStyle = body.color;
+            ctx.globalAlpha = t1 * (st.selectedId === body.id ? 0.55 : 0.26);
+            ctx.lineWidth = st.selectedId === body.id ? 2 : 1.4;
+            ctx.beginPath();
+            ctx.moveTo(cx + Math.cos(a0) * rx, cy - Math.sin(a0) * ry);
+            ctx.lineTo(cx + Math.cos(a1) * rx, cy - Math.sin(a1) * ry);
+            ctx.stroke();
+          }
+          ctx.globalAlpha = 1;
+        });
+      }
+
       // Sort back-to-front by Y coordinate so closer planets overlap Sun naturally
       renderQueue.sort((a, b) => a.y - b.y);
       renderQueue.forEach(({ body, x, y, r }) => {
@@ -490,9 +517,7 @@ export default function SolarSystem() {
         )
       : null;
 
-  return (
-    <section id="solar-system" className="solar-section" aria-label="Interactive Solar System">
-      <div className="container">
+  const shell = (
         <div className="solar-shell">
           <div className="solar-topbar">
             <div>
@@ -641,6 +666,16 @@ export default function SolarSystem() {
                       {selectedLonDeg ? `${selectedLonDeg}°` : selectedBody.period}
                     </div>
                   </div>
+                  {selectedBody.orbitalSpeed && (
+                    <div className="stat-cell">
+                      <div className="stat-label">Real Speed</div>
+                      <div className="stat-value">{selectedBody.orbitalSpeed}</div>
+                    </div>
+                  )}
+                  <div className="stat-cell">
+                    <div className="stat-label">Orbit Period</div>
+                    <div className="stat-value">{selectedBody.period}</div>
+                  </div>
                 </div>
 
                 <a href={selectedBody.linkHref} className="inspector-link">
@@ -667,7 +702,13 @@ export default function SolarSystem() {
             ))}
           </div>
         </div>
-      </div>
+  );
+
+  if (embedded) return shell;
+
+  return (
+    <section id="solar-system" className="solar-section" aria-label="Interactive Solar System">
+      <div className="container">{shell}</div>
     </section>
   );
 }
